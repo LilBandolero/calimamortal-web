@@ -52,6 +52,21 @@ footer a{color:#f0e6d2;padding-block:10px}
 footer p{flex-basis:100%;max-width:none}
 .doc{max-width:760px;margin:auto;padding:36px 18px 64px;display:grid;gap:14px}
 .doc h1{font-size:44px}.doc h2{font-size:27px;margin-top:14px}
+.doc ul{margin:0;padding-left:20px;display:grid;gap:8px}.doc li{max-width:62ch}
+.nt{justify-content:space-between;align-items:center}
+.nt .bk{font:700 25px/1 "Barlow Condensed",sans-serif;padding-inline:0}.nt .bk span{color:#e8a33d}
+.nov{padding-block:clamp(28px,4vw,56px)}
+.nov header{display:grid;gap:10px;margin-bottom:clamp(30px,4vw,56px)}
+.nov h1{font-size:clamp(52px,7vw,88px);line-height:.92}
+.nov article{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center;margin-bottom:clamp(44px,6vw,80px)}
+.nov article img{border-radius:6px}
+.nov article h2{font-size:clamp(32px,3.6vw,44px)}
+.ver{color:#e8a33d;font-weight:600;margin-top:8px}
+.nov ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.nov li{padding-left:18px;position:relative}.nov li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:#e8a33d;border-radius:2px}
+.ini{padding-block:0}.par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.par figure{grid-column:auto;aspect-ratio:16/10}
+.split.lo .pic{background-position:right center}
 @media(max-width:760px){
 .hero{background-position:81% 0;background-size:auto 78%;min-height:min(94svh,780px)}
 .hero::before{background:linear-gradient(0deg,#1c1916 28%,rgba(28,25,22,.72) 48%,transparent 72%)}
@@ -62,4 +77,5 @@ figcaption{font-size:19px;padding:5px 11px}
 .split,.split+.split{grid-template-columns:minmax(0,1fr)}.split+.split .pic{order:0}
 .split .pic{min-height:0;aspect-ratio:4/3}
 .modes,.pay .in{grid-template-columns:minmax(0,1fr)}.modes{gap:26px}}
+@media(max-width:760px){.nov article{grid-template-columns:minmax(0,1fr);gap:16px}.par{gap:6px}.par figure{aspect-ratio:16/10}.par figcaption{font-size:16px;padding:3px 8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
