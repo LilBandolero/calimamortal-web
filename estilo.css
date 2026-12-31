@@ -34,6 +34,9 @@ figure{margin:0;position:relative;overflow:hidden;border-radius:6px;background:#
 
 figure img{width:100%;height:100%;object-fit:cover}
 figcaption{position:absolute;left:0;bottom:0;background:rgba(15,13,10,.86);padding:6px 14px;font:700 21px/1.2 "Barlow Condensed",sans-serif;border-top-right-radius:6px}
+.masde{margin-top:10px}.masde summary{display:flex;align-items:center;justify-content:center;gap:12px;min-height:54px;border-radius:6px;background:#332d26;font-weight:600;cursor:pointer;list-style:none}.masde summary::-webkit-details-marker{display:none}.masde summary:hover{background:#4b4338}
+.masde summary::after{content:"";width:11px;height:11px;border:solid #e8a33d;border-width:0 3px 3px 0;transform:translateY(-3px) rotate(45deg)}.masde[open] summary::after{transform:translateY(3px) rotate(225deg)}
+.masde .z,.masde[open] .a{display:none}.masde[open] .z{display:inline}.masde .grid{margin-top:10px}
 .osm{font-size:14px;color:#b7aa94;margin-top:12px}.osm a{color:inherit}
 .split{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:#26221d}
 .split+.split{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
